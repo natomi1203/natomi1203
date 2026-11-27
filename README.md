@@ -23,6 +23,10 @@ I work end to end—from problem formulation and modeling to architecture, imple
 - **ML Engineering & MLOps** — training and inference pipelines, monitoring, reliability, and performance
 - **Data Engineering** — ETL/ELT, large-scale data processing, and data platform design
 
+## Research
+
+- [**Information-Preserving Aggregation under Finite Beam Search: Two Validation Studies of Purchase-Aware Tree Distillation**](https://github.com/natomi1203/purchase-aware-tree-distillation) — [PDF](https://github.com/natomi1203/purchase-aware-tree-distillation/blob/main/ptd-finite-beam-boundary-arxiv.pdf)
+
 ## Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
