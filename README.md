@@ -25,7 +25,13 @@ I work end to end—from problem formulation and modeling to architecture, imple
 
 ## Research
 
-- [**Information-Preserving Aggregation under Finite Beam Search: Two Validation Studies of Purchase-Aware Tree Distillation**](https://github.com/natomi1203/purchase-aware-tree-distillation) — [View PDF](https://github.com/natomi1203/purchase-aware-tree-distillation/blob/main/paper.pdf)
+### Information-Preserving Aggregation under Finite Beam Search
+
+[**Read the preprint and research note**](https://github.com/natomi1203/purchase-aware-tree-distillation) · [**View PDF**](https://github.com/natomi1203/purchase-aware-tree-distillation/blob/main/paper.pdf)
+
+*Two Validation Studies of Purchase-Aware Tree Distillation* investigates candidate retrieval for e-commerce recommendation under finite beam-search budgets. Using two independent public-data validation studies, the paper records different outcomes for information-preserving tree aggregation and treats finite-beam reachability as a hypothesis for future controlled research—not as an established causal explanation.
+
+**Keywords:** recommender systems, information retrieval, candidate generation, purchase prediction, tree distillation, finite beam search, offline evaluation
 
 ## Technologies
 
