@@ -25,7 +25,7 @@ I work end to end—from problem formulation and modeling to architecture, imple
 
 ## Research
 
-- [**Information-Preserving Aggregation under Finite Beam Search: Two Validation Studies of Purchase-Aware Tree Distillation**](https://github.com/natomi1203/purchase-aware-tree-distillation) — [Download PDF](https://github.com/natomi1203/purchase-aware-tree-distillation/raw/refs/heads/main/ptd-finite-beam-boundary-arxiv.pdf)
+- [**Information-Preserving Aggregation under Finite Beam Search: Two Validation Studies of Purchase-Aware Tree Distillation**](https://github.com/natomi1203/purchase-aware-tree-distillation) — [Download PDF](https://github.com/natomi1203/purchase-aware-tree-distillation/raw/refs/heads/main/paper.pdf)
 
 ## Technologies
 
