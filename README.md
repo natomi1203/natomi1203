@@ -41,6 +41,20 @@ This follow-up study tests a narrowly defined explanation for the earlier cross-
 
 **Keywords:** recommender systems, candidate generation, tree retrieval, finite beam search, reproducibility, falsification
 
+### Before Opening Labels: Finite-Sample Retention-Disagreement Certificates for Tree Retrieval
+
+[**Read the paper and aggregate-evidence release**](https://github.com/natomi1203/retention-disagreement-certificates) · [**View PDF**](https://github.com/natomi1203/retention-disagreement-certificates/blob/main/paper/paper.pdf)
+
+This study introduces a finite-sample, label-admission certificate for tree
+retrieval experiments. It asks whether frozen aggregation rules change retained
+candidate sets enough to support a practically relevant metric contrast before
+behavioral labels are opened. Across Online Retail II, Amazon Musical
+Instruments, and Taobao UserBehavior, the paper shows that candidate
+disagreement is necessary for an aggregation effect but does not guarantee its
+direction, final retrieval quality, or causal mechanism.
+
+**Keywords:** recommender systems, information retrieval, candidate generation, tree retrieval, finite beam search, offline evaluation, reproducibility
+
 ## Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
