@@ -33,6 +33,14 @@ I work end to end—from problem formulation and modeling to architecture, imple
 
 **Keywords:** recommender systems, information retrieval, candidate generation, purchase prediction, tree distillation, finite beam search, offline evaluation
 
+### Finite-Beam Tree Aggregation: Controlled and Falsification Studies
+
+[**Read the paper and reproducibility package**](https://github.com/natomi1203/purchase-aware-retrieval-research/tree/main/research/ptd-controlled-factorial) · [**View PDF**](https://github.com/natomi1203/purchase-aware-retrieval-research/blob/main/research/ptd-controlled-factorial/manuscript/paper.pdf)
+
+*Finite-Beam Tree Aggregation: Controlled and Falsification Studies* tests whether matched session-history context explains the relative behavior of true-sum-mass and max-descendant aggregation under finite beam search. It reports separate, unpooled controlled YOOCHOOSE, external DIGINETICA, and adaptive-rule OTTO studies; none establishes a universal winner or identifies the cross-dataset boundary condition.
+
+**Keywords:** recommender systems, candidate generation, tree retrieval, finite beam search, reproducibility, falsification
+
 ## Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
