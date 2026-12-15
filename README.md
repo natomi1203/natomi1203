@@ -23,38 +23,6 @@ I work end to end—from problem formulation and modeling to architecture, imple
 - **ML Engineering & MLOps** — training and inference pipelines, monitoring, reliability, and performance
 - **Data Engineering** — ETL/ELT, large-scale data processing, and data platform design
 
-## Research
-
-### Information-Preserving Aggregation under Finite Beam Search
-
-[**Read the preprint and research note**](https://github.com/natomi1203/purchase-aware-tree-distillation) · [**View PDF**](https://github.com/natomi1203/purchase-aware-tree-distillation/blob/main/paper.pdf)
-
-*Two Validation Studies of Purchase-Aware Tree Distillation* investigates candidate retrieval for e-commerce recommendation under finite beam-search budgets. Using two independent public-data validation studies, the paper records different outcomes for information-preserving tree aggregation and treats finite-beam reachability as a hypothesis for future controlled research—not as an established causal explanation.
-
-**Keywords:** recommender systems, information retrieval, candidate generation, purchase prediction, tree distillation, finite beam search, offline evaluation
-
-### Finite-Beam Tree Aggregation: Controlled and Falsification Studies
-
-[**Read the paper and aggregate-evidence release**](https://github.com/natomi1203/finite-beam-tree-aggregation) · [**View PDF**](https://github.com/natomi1203/finite-beam-tree-aggregation/blob/main/paper/paper.pdf)
-
-This follow-up study tests a narrowly defined explanation for the earlier cross-dataset result: whether matched session-history context changes the relative behavior of true-sum-mass and max-descendant aggregation under finite beam search. It reports separate, unpooled controlled YOOCHOOSE, external DIGINETICA, and adaptive-rule OTTO studies. The results do not identify a universal winner or a causal explanation for the earlier difference.
-
-**Keywords:** recommender systems, candidate generation, tree retrieval, finite beam search, reproducibility, falsification
-
-### Before Opening Labels: Finite-Sample Retention-Disagreement Certificates for Tree Retrieval
-
-[**Read the paper and aggregate-evidence release**](https://github.com/natomi1203/retention-disagreement-certificates) · [**View PDF**](https://github.com/natomi1203/retention-disagreement-certificates/blob/main/paper/paper.pdf)
-
-This study introduces a finite-sample, label-admission certificate for tree
-retrieval experiments. It asks whether frozen aggregation rules change retained
-candidate sets enough to support a practically relevant metric contrast before
-behavioral labels are opened. Across Online Retail II, Amazon Musical
-Instruments, and Taobao UserBehavior, the paper shows that candidate
-disagreement is necessary for an aggregation effect but does not guarantee its
-direction, final retrieval quality, or causal mechanism.
-
-**Keywords:** recommender systems, information retrieval, candidate generation, tree retrieval, finite beam search, offline evaluation, reproducibility
-
 ## Technologies
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -129,6 +97,12 @@ Applied statistical modeling and consumer panel data analytics to solve business
 - Consumer Panel Data & Behavioral Analytics
 - Social Listening & Trend Discovery
 - Sales Optimization & Consumer Insights
+
+## Research
+
+- **[Information-Preserving Aggregation under Finite Beam Search](https://github.com/natomi1203/purchase-aware-tree-distillation)** — Two public-data validation studies of purchase-aware tree distillation. [PDF](https://github.com/natomi1203/purchase-aware-tree-distillation/blob/main/paper.pdf)
+- **[Finite-Beam Tree Aggregation: Controlled and Falsification Studies](https://github.com/natomi1203/finite-beam-tree-aggregation)** — Controlled and external tests of proposed finite-beam boundary explanations. [PDF](https://github.com/natomi1203/finite-beam-tree-aggregation/blob/main/paper/paper.pdf)
+- **[Before Opening Labels](https://github.com/natomi1203/retention-disagreement-certificates)** — A finite-sample label-admission certificate for tree-retrieval experiments. [PDF](https://github.com/natomi1203/retention-disagreement-certificates/blob/main/paper/paper.pdf)
 
 ## Patents
 
