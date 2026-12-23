@@ -104,6 +104,7 @@ Applied statistical modeling and consumer panel data analytics to solve business
 - **[Information-Preserving Aggregation under Finite Beam Search](https://github.com/natomi1203/purchase-aware-tree-distillation)** — Two public-data validation studies of purchase-aware tree distillation. [PDF](https://github.com/natomi1203/purchase-aware-tree-distillation/blob/main/paper.pdf)
 - **[Finite-Beam Tree Aggregation: Controlled and Falsification Studies](https://github.com/natomi1203/finite-beam-tree-aggregation)** — Controlled and external tests of proposed finite-beam boundary explanations. [PDF](https://github.com/natomi1203/finite-beam-tree-aggregation/blob/main/paper/paper.pdf)
 - **[Before Opening Labels: Retention-Disagreement Certificates for Tree Retrieval](https://github.com/natomi1203/retention-disagreement-certificates)** — A finite-sample label-admission certificate for tree-retrieval experiments. [PDF](https://github.com/natomi1203/retention-disagreement-certificates/blob/main/paper/paper.pdf)
+- **[Diagnosing Candidate Replacement in Purchase Retrieval](https://github.com/natomi1203/diagnosing-candidate-replacement)** — Recall gain and support bounds for candidate replacement under fixed retrieval conditions. [PDF](https://github.com/natomi1203/diagnosing-candidate-replacement/blob/main/paper/diagnosing-candidate-replacement-v103.pdf) · [Reproducibility ZIP](https://github.com/natomi1203/diagnosing-candidate-replacement/releases/download/v103/diagnosing-candidate-replacement-v103.zip)
 
 ## Patents
 
